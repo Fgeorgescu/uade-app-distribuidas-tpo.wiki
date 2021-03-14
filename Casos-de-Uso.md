@@ -6,13 +6,13 @@ De la lectura de la consigna, detectamos los casos de uso que debemos cubrir. Lu
 
 Para unificar el desarrollo de los casos de uso, proponemos el siguiente template a completar:
 
-> Título
-> Finalidad
-> Pasos a seguir
-> Diagrama de secuencia
-> Vistas necesarias
-> Endpoints necesarios
-> Resumen en caso de necesitarlo
+> - Título
+> - Finalidad
+> - Pasos a seguir
+> - Diagrama de secuencia
+> - Vistas necesarias
+> - Endpoints necesarios
+> - Resumen en caso de necesitarlo
 
 # Índice
 - [Crear una cuenta](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Crear-una-cuenta)
