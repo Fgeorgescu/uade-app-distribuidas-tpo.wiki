@@ -7,4 +7,4 @@ En esta wiki vamos a centralizar la documentación, consignas, información, etc
 ## Índice
 
 - [Consigna](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Consigna)
-- [Casos de Uso](asd)
+- [Casos de Uso](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Casos-de-Uso)
