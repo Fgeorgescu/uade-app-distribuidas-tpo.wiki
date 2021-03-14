@@ -8,3 +8,8 @@ En esta wiki vamos a centralizar la documentación, consignas, información, etc
 
 - [Consigna](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Consigna)
 - [Casos de Uso](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Casos-de-Uso)
+
+## Herramientas usadas
+
+- [SequenceDiagrams](https://sequencediagram.org/) para diagramas de sequencia
+- Fligma: Maquetado
