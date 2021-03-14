@@ -15,4 +15,4 @@ Para unificar el desarrollo de los casos de uso, proponemos el siguiente templat
 > Resumen en caso de necesitarlo
 
 # Índice
-- [Crear una cuenta](asd)
+- [Crear una cuenta](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Crear-una-cuenta)
