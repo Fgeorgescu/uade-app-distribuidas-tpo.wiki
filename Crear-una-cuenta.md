@@ -33,3 +33,6 @@
 #### Requisitos adicionales 
 1. Mail cuando se acepta a un usuario con el código para crear contraseña
 
+### Diagrama de sequencia
+
+![Diagrama de secuencia - Crear cuenta](https://drive.google.com/drive/folders/1YTOK5wqqoJAavHPCjUJZeaReBhvXnBkW)
