@@ -35,4 +35,4 @@
 
 ### Diagrama de sequencia
 
-![Diagrama de secuencia - Crear cuenta](/uade-app-distribuidas-tpo/documentation/assets/crear-cuenta.png)
+![Diagrama de secuencia - Crear cuenta](https://github.com/Fgeorgescu/uade-app-distribu)
