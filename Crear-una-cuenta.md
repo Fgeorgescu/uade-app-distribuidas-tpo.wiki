@@ -35,4 +35,4 @@
 
 ### Diagrama de sequencia
 
-![Diagrama de secuencia - Crear cuenta](https://drive.google.com/drive/folders/1YTOK5wqqoJAavHPCjUJZeaReBhvXnBkW)
+![Diagrama de secuencia - Crear cuenta](/uade-app-distribuidas-tpo/documentation/assets/crear-cuenta.png)
