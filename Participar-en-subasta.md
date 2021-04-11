@@ -20,7 +20,7 @@
 7.	El sistema mostrará un modal con la oferta mínima(+1% del base aplicado al precio actual) y máxima (+20% del precio actual) posible para el usuario
 8.	El usuario ingresara el valor que desea ofertar y presionara el botón “Pujar”
 9.	El sistema actualizará mostrará el mensaje de que y oferta se realizó de manera correcta y el precio actual; pudiendo volver al menú del artículo.
-10.     Finalizado el tiempo desde la ultima oferta, se le notificará al usuario que ganó el producto pujado.
+9.	Finalizado el tiempo desde la ultima oferta, se le notificará al usuario que ganó el producto pujado.
 
 ### Pantallas
 1.	Iniciar sesión
