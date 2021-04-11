@@ -14,7 +14,7 @@
 1.	 El usuario ingresa a la aplicación creando una cuenta (CU: Crear cuenta) o se loguea con su usuario (CU: Ingresar usuario) en caso de tenerlo.
 2.	En el menú principal el usuario que se encuentra registrado y con un ID de la subasta (CU: registrarse en subasta) presionará el botón “Mis subastas”
 3.	Le aparecerán por pantalla las distintas subastas en las que esté registrado y podrá presionar sobre la que desee para ingresar en ella siempre y cuando sea dentro de el/los día/s y horario/s establecido/s.
-4.	Al presionar sobre una subasta la aplicación lo llevará a una pantalla en la cual tendrá 2 botones: “Participar en subasta” o “Ver Online”
+4.	Al presionar sobre una subasta la aplicación lo llevará a una pantalla en la cual tendrá 2 botones: “Participar” o “Ver Online”
 5.	El usuario presionará en “Participar”
 6.	La aplicación le mostrará a través de una foto el artículo que se está subastando con su precio actual, tiempo restante, historial de ofertantes con sus respectivas ofertas y el botón “Ofertar”.
 7.	El sistema mostrará un modal con la oferta mínima(+1% del base aplicado al precio actual) y máxima (+20% del precio actual) posible para el usuario
