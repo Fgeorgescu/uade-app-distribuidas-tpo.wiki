@@ -23,13 +23,18 @@
 9.	Finalizado el tiempo desde la ultima oferta, se le notificará al usuario que ganó el producto pujado.
 
 ### Pantallas
-1.	Iniciar sesión
-2.	Home
-3.	Mis subastas
-4.	Pujar
+1.	Acceso
+2.	Ingresar
+3.	Menu Principal
+4.	Listado de MisSubastas
+5.	Participar/ver
+6.	Subasta
+7.	Pujar
+8.	Pujado
+9.	Historial de Pujas
 
 ### Backend
 
 
 
-### Diagrama de sequencia
+### Diagrama de secuencia
