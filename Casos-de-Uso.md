@@ -16,3 +16,4 @@ Para unificar el desarrollo de los casos de uso, proponemos el siguiente templat
 
 # Índice
 - [Crear una cuenta](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Crear-una-cuenta)
+- [Participar en subasta](https://github.com/Fgeorgescu/uade-app-distribuidas-tpo/wiki/Participar-en-subasta)
