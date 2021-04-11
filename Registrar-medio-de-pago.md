@@ -15,4 +15,4 @@
 #### Requisitos adicionales 
 
 
-### Diagrama de sequencia
+### Diagrama de secuencia
